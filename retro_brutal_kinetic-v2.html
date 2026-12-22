@@ -48,7 +48,7 @@ const BEAT=60/87.5;
 const $=id=>document.getElementById(id), stage=$("stage"), audio=$("audio");
 const saved=JSON.parse($("saved").textContent);
 // detik mulai tiap baris (perkiraan per 5 ketukan; bisa diatur lewat tombol Sinkron)
-let TIMES=saved?saved.times:[1.87, 4.0, 6.5, 9.96, 14.32, 18.31, 21.14, 23.45, 26.08];
+let TIMES=saved?saved.times:[1.9, 2.0, 6.1, 9.96, 14.32, 18.31, 21.14, 23.45, 26.08];
 let TEXT=saved?saved.text:"";
 $("teks").value=TEXT;
 
